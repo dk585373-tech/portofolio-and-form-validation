@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio and form validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <nav>
+        <a href="#About">About</a>
+        <a href="#Skill">Skills</a>
+        <a href="#Project">Project</a>
+        <a href="#Contact">Contact</a>
+    </nav>
+
+    <h1>Dineshkumar</h1>
+    <h2>Full Stack Developer</h2>
+    <hr>
+</header>
+
+<!-- Profile Image -->
+<img width="250" height="300"
+     src="https://i.pinimg.com/1200x/57/be/84/57be849433fc4628a2b82122fd2284d8.jpg"
+     alt="Dineshkumar">
+
+<main>
+
+<!-- About -->
+<section id="About">
+    <h2>About Me</h2>
+    <p>
+        I am <strong>Dineshkumar</strong>, a <strong>DEEE</strong> graduate with a strong interest
+        in web development and teaching. I enjoy creating clean, structured,
+        and user-friendly web pages and continuously improving my skills.
+    </p>
+    <hr>
+</section>
+
+<!-- Skills -->
+<section id="Skill">
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Basic JavaScript</li>
+        <li>Computer Fundamentals</li>
+        <li>MS Office</li>
+        <li>Excel</li>
+        <li>Type Writing</li>
+    </ul>
+    <hr>
+</section>
+
+<!-- Projects -->
+<section id="Project">
+    <h2>Projects</h2>
+    <ul>
+        <li>Personal Portfolio Website – HTML & CSS</li>
+        <li>Form Validattion</li>
+    </ul>
+    <hr>
+</section>
+
+<!-- Strengths -->
+<section>
+    <h2>Strengths</h2>
+    <ul>
+        <li>Hardworking and self-motivated</li>
+        <li>Strong willingness to learn</li>
+        <li>Positive attitude</li>
+    </ul>
+    <hr>
+</section>
+
+<!-- Objective -->
+<section>
+    <h2>Career Objective</h2>
+    <p>
+        To secure a challenging position where I can utilize my technical
+        knowledge and contribute to organizational growth.
+    </p>
+    <hr>
+</section>
+
+<!-- Contact Info -->
+<section id="Contact">
+    <h2>Contact Information</h2>
+    <ul>
+        <li>Email: <a href="mailto:dk585373@gmail.com">dk585373@gmail.com</a></li>
+        <li>Phone: 9150301688</li>
+        <li>Location: Tamil Nadu, India</li>
+        <li>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/dineshkumar-s-348469163" target="_blank">
+                View Profile
+            </a>
+        </li>
+    </ul>
+    <hr>
+</section>
+
+<!-- Contact Form -->
+<section class="form-container">
+    <h2>Contact Form</h2>
+
+    <form novalidate>
+        <div class="field">
+            <input type="text" required minlength="3" placeholder=" ">
+            <label>Name</label>
+            <span>Name must be at least 3 characters</span>
+        </div>
+
+        <div class="field">
+            <input type="email" required placeholder=" ">
+            <label>Email</label>
+            <span>Enter a valid email</span>
+        </div>
+
+        <div class="field">
+            <input type="text" required minlength="5" placeholder=" ">
+            <label>Subject</label>
+            <span>Subject must be 5+ characters</span>
+        </div>
+
+        <div class="field">
+            <textarea required minlength="10" placeholder=" "></textarea>
+            <label>Message</label>
+            <span>Message must be 10+ characters</span>
+        </div>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+</main>
+
+<!-- Footer -->
+    <footer>
+    <marquee direction="right" scrollamount="4">
+        2026 © Dineshkumar | All Rights Reserved
+    </marquee>
+</footer>
+
+</body>
+</html>
